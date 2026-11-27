@@ -27,6 +27,7 @@ Depends: ${misc:Depends},
          assistant-button,
          ofono-binder-plugin-ext-mtk,
          pulseaudio-module-audio-manager,
+         mtk-meta-manager,
          krypton-factory-image,
          krypton-modem-image,
 Description: adaptation-furiphone-krypton - meta
